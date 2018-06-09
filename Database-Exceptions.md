@@ -18,8 +18,7 @@ Thrown when an error in database occur. It get message from mysqli_error() and c
 ## QueryException
 
 100. Unallowed alias. Thrown when you try to use alias in place where can`t be an alias. For example in ORDER BY clause. 
-101. Wrong type of join. Thrown when you make a type in JOIN's type. 
-`PIDGHT JOIN`, for example. 
+101. No join found for ON statement. Thrown when use on() method before join() method. 
 
 ### Usage:
 
