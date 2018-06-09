@@ -7,13 +7,13 @@ Thrown when an error in database occur. It get message from mysqli_error() and c
 Usage:
 
     try {
-      `$db->select(['aa'])`
-        `->from('tbl')`
-        `->limit(10)`
-        `->execute();`
-    `} catch(\Imp\Db\Exception\DbException $e) {`
-       `// do something`
-    `}`
+        $db->select(['aa'])
+            ->from('tbl')
+            ->limit(10)
+            ->execute();
+    } catch(\Imp\Db\Exception\DbException $e) {`
+        // do something`
+    }
 
 ## QueryException
 
