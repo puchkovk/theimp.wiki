@@ -4,7 +4,7 @@ There are two types of exceptions in Db:
 
 Thrown when an error in database occur. It get message from mysqli_error() and code from mysqli_errno().
 
-Usage:
+### Usage:
 
     try {
         $db->select(['aa'])
@@ -18,3 +18,15 @@ Usage:
 ## QueryException
 
 100. Unallowed alias. Thrown when you try to use alias in place where can`t be an alias. For example in ORDER BY clause. 
+
+### Usage:
+
+    try {
+        $db->select(['aa'])
+            ->from('tbl')
+            ->orderBy(['tbl','t'], 'ASC')
+            ->limit(10)
+            ->execute();
+    } catch(\Imp\Db\Exception\QueryException $e) {`
+        // do something`
+    }
