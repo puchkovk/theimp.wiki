@@ -19,7 +19,7 @@ Thrown when an error in database occur. It get message from mysqli_error() and c
 
 100. Unallowed alias. Thrown when you try to use alias in place where can`t be an alias. For example in ORDER BY clause. 
 101. Wrong type of join. Thrown when you make a type in JOIN's type. 
-For example, `... PIDGHT LOIN ...`. 
+`PIDGHT JOIN`, for example. 
 
 ### Usage:
 
