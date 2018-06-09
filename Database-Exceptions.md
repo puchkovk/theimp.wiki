@@ -5,7 +5,8 @@ There are two types of exceptions in Db:
 Thrown when an error in database occur. It get message from mysqli_error() and code from mysqli_errno().
 
 Usage:
-    `try {`
+
+    try {
       `$db->select(['aa'])`
         `->from('tbl')`
         `->limit(10)`
