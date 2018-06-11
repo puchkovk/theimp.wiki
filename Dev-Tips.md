@@ -1,6 +1,6 @@
 ## Virtual Box
 
-Once you use Virtualbox to run PHP in Linux envireoment when you develop on Windows mashine, 
+Once you use Virtualbox to run PHP in Linux environment when you develop on Windows, 
 it's good idea to use shared forder to sync your files between Host and Guest. Some words about:
 
 I use last stable Debian. Ubuntu also good choice.
@@ -11,7 +11,7 @@ After installing Virtual Box Guest Additions ([Debian manual](https://wiki.debia
 
 Make a shared folder in Virtualbox Manager interface:
 
-Click on your mashine -> Settings -> Shared Folders -> add (+).
+Click on your machine -> Settings -> Shared Folders -> add (+).
 
 For example, shared forder name is "sites"
 
